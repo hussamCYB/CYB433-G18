@@ -11,7 +11,7 @@ Course: CYB433 - Blockchain Technologies, Taibah University. Use case 1 - Academ
 | Ammar musayed Alrufayi | 4400537 |
 | Amer Fahad Aljohani | 4400669 |
 | Hassan Tariq ALradadi | 4402602 |
-| | |
+| Eyad Ali Alsaedi| 4401805 |
 | | |
 
 ## Deployment (Sepolia)
